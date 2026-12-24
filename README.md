@@ -74,3 +74,11 @@ Postęp i notatki zostają w telefonie. Apka nie ma zgody na internet i nie ma k
 ## Czcionki
 
 Bricolage Grotesque i Atkinson Hyperlegible Next, licencja SIL OFL, treść w [`assets/FONT-LICENSE.txt`](assets/FONT-LICENSE.txt).
+
+## Prawa autorskie
+
+© 2026 Maniek19-ENG. Wszelkie prawa zastrzeżone.
+
+Apkę możesz pobrać i używać jej do własnej nauki. Bez pisemnej zgody autora nie wolno przerabiać kodu, publikować go ani rozpowszechniać zmienionych wersji. Nie dotyczy to czcionek, które mają własną licencję.
+
+*All rights reserved. You may download and use the app for personal study. Modifying or redistributing the code requires the author's written permission.*
