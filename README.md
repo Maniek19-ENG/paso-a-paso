@@ -13,7 +13,7 @@ Apka na Androida do nauki hiszpańskiego z własnych notatek. Wklejasz słówka 
 
 ## Instalacja
 
-Pobierz `Paso-a-Paso.apk` z zakładki [Releases](../../releases/latest) i otwórz na telefonie z Androidem 8 lub nowszym. Telefon poprosi o zgodę na instalację spoza sklepu.
+[Pobierz Paso-a-Paso.apk](https://github.com/Maniek19-ENG/paso-a-paso/raw/main/pobierz/Paso-a-Paso.apk) i otwórz na telefonie z Androidem 8 lub nowszym. Telefon poprosi o zgodę na instalację spoza sklepu.
 
 Apka używa hiszpańskiego głosu i rozpoznawania mowy z telefonu. Samo rozpoznawanie może potrzebować internetu. Bez niego możesz ocenić swoją wymowę samodzielnie.
 
@@ -64,6 +64,8 @@ Ekrany są w HTML i JavaScripcie (`assets/`), a jedna klasa w Javie obsługuje g
 ```
 
 Test, który przechodzi cały program w przeglądarce: `python testy/przejscie.py`.
+
+Wersja 1.0 przeszła testy ekranów w przeglądarce. Wczytywanie pliku `.json` nie było jeszcze sprawdzone na prawdziwym telefonie.
 
 ## Prywatność
 
