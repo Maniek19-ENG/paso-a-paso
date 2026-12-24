@@ -1,0 +1,107 @@
+{
+ "paso": 1,
+ "lekcje": [
+  {
+   "id": "u-lekarza",
+   "t": "U lekarza",
+   "o": "Objawy i wizyta",
+   "z": "Przykładowy plik",
+   "g": [
+    {
+     "t": "Gdy coś Cię boli, użyj me duele: Me duele la garganta."
+    },
+    {
+     "tab": [
+      [
+       "Co boli",
+       "Zdanie"
+      ],
+      [
+       "jedna rzecz",
+       "Me duele la cabeza"
+      ],
+      [
+       "kilka rzeczy",
+       "Me duelen los ojos"
+      ]
+     ]
+    }
+   ],
+   "w": [
+    [
+     "la receta",
+     "recepta"
+    ],
+    [
+     "la farmacia",
+     "apteka"
+    ],
+    [
+     "la fiebre",
+     "gorączka"
+    ],
+    [
+     "la tos",
+     "kaszel"
+    ],
+    [
+     "el jarabe",
+     "syrop"
+    ],
+    [
+     "la garganta",
+     "gardło"
+    ],
+    [
+     "la cita",
+     "umówiona wizyta"
+    ]
+   ],
+   "s": [
+    [
+     "Me duele la garganta",
+     "Boli mnie gardło"
+    ],
+    [
+     "Necesito una cita con el médico",
+     "Potrzebuję wizyty u lekarza"
+    ],
+    [
+     "¿Dónde está la farmacia?",
+     "Gdzie jest apteka?"
+    ],
+    [
+     "Tengo fiebre desde ayer",
+     "Mam gorączkę od wczoraj"
+    ]
+   ],
+   "d": [
+    [
+     "Me ___ la garganta.",
+     "duele",
+     [
+      "duelen",
+      "duelo"
+     ],
+     "Jedna rzecz: duele."
+    ],
+    [
+     "Me ___ los ojos.",
+     "duelen",
+     [
+      "duele",
+      "dolor"
+     ],
+     "Kilka rzeczy: duelen."
+    ]
+   ],
+   "f": [
+    [
+     "Tengo fiebre desde hace ayer",
+     "Tengo fiebre desde ayer",
+     "Od konkretnej chwili: samo desde."
+    ]
+   ]
+  }
+ ]
+}
